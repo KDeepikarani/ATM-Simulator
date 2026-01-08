@@ -1,0 +1,15 @@
+# Java compiled files
+*.class
+
+# Logs
+*.log
+
+# MySQL connector
+lib/mysql-connector-*.jar
+*.zip
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
